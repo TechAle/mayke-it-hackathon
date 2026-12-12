@@ -5,8 +5,6 @@ description: Un'app che trasforma le piccole abitudini quotidiane in quest, dove
 highlight: Hackathon di un mese · coordinamento
 stack:
   - JavaScript
-  - jQuery
-  - Bootstrap
 languages: [JavaScript, CSS]
 types: [frontend, game]
 priority: 3
