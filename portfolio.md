@@ -1,18 +1,18 @@
 ---
 name: Totality
 tagline: Salute mentale, sotto forma di quest
-description: App web nata al Mayke it hackathon, che trasforma piccole abitudini quotidiane in quest con ricompense, livelli e dialoghi con personaggi. Quattro persone, nessun backend, tutto nel browser.
-highlight: Hackathon · programmazione
+description: Un'app che trasforma le piccole abitudini quotidiane in quest, dove completi un incarico nella vita reale, guadagni esperienza, sali di livello e sblocchi dialoghi. Nata in un mese di hackathon con quattro persone che non si conoscevano, senza backend.
+highlight: Hackathon di un mese · coordinamento
 stack:
   - JavaScript
   - jQuery
   - Bootstrap
 languages: [JavaScript, CSS]
 types: [frontend, game]
-priority: 5
+priority: 3
 status: finished
 start_date: 2024-05
-end_date: 2024-05
+end_date: 2024-06
 ---
 
 ## Contesto
@@ -23,19 +23,19 @@ Il risultato è una piccola esperienza narrativa: un personaggio ti accompagna, 
 
 ## Il mio ruolo
 
-Ero il programmatore del gruppo, con altre tre persone (design, ricerca e storia). Ho scritto il front-end e la logica di gioco: il sistema delle quest con i loro sblocchi, le skill con livello ed esperienza, le schede karma, il motore delle conversazioni e la persistenza nello stato del browser.
+Ero il programmatore e coordinavo il gruppo: quattro persone che non si conoscevano prima dell'hackathon, un mese di lavoro per arrivare alla demo. Nessuno ci diceva cosa fare: organizzazione, tempi e decisioni erano nostri. Le scelte tecniche le ho prese io, senza supervisione: nessuno del gruppo aveva mai fatto un progetto così, e non c'era un tutor a decidere per noi. Ho scritto il front-end e la logica di gioco: il sistema delle quest con i loro sblocchi, le skill con livello ed esperienza, le schede karma, il motore delle conversazioni e la persistenza nello stato del browser. Tenere insieme un gruppo nato da zero, con competenze diverse e una scadenza fissa, è stata la parte meno visibile e più difficile.
 
 ## Cosa fa
 
-- **Quest a catena**: incarichi giornalieri che si sbloccano uno dopo l'altro (livello 1, 5, 10), ognuno con la sua ricompensa in esperienza.
-- **Skill**: aree come benessere fisico, sonno, conoscenza e immagine di sé, ognuna con livello ed esperienza.
-- **Karma**: schede tematiche che registrano i progressi nei diversi ambiti.
-- **Conversazioni**: dialoghi con personaggi, con storico e scelta della conversazione.
+- **47 quest a catena**: incarichi giornalieri che si sbloccano uno dopo l'altro (livello 1, 5, 10), ognuno con la sua ricompensa in esperienza.
+- **10 skill**: aree come benessere fisico, sonno, conoscenza e immagine di sé, ognuna con livello ed esperienza.
+- **9 schede karma**: registrano i progressi nei diversi ambiti della vita quotidiana.
+- **4 conversazioni**: dialoghi con personaggi, con storico delle scelte.
 - **Intro cinematografica**: una sequenza iniziale che introduce il mondo e il tono dell'app.
 
 ## Architettura
 
-Sito statico in HTML, CSS e JavaScript, con jQuery e Bootstrap. La logica è divisa per dominio: `quests/` contiene le definizioni delle quest e la loro gestione, `skillManager` e `karmaManager` tengono livelli ed esperienza, `conversations/` gestisce i dialoghi, `effectManager` le animazioni e `historyManager` la navigazione indietro.
+Sito statico in HTML, CSS e JavaScript, circa 3.200 righe, con jQuery e Bootstrap. La logica è divisa per dominio: `quests/` contiene le definizioni delle quest e la loro gestione, `skillManager` e `karmaManager` tengono livelli ed esperienza, `conversations/` gestisce i dialoghi, `effectManager` le animazioni e `historyManager` la navigazione indietro.
 
 Non c'è un backend: lo stato vive nei cookie del browser, quindi l'app funziona senza account e senza database. Il deploy è su GitHub Pages con un workflow di pubblicazione.
 
@@ -48,6 +48,6 @@ Non c'è un backend: lo stato vive nei cookie del browser, quindi l'app funziona
 
 ## Stato e limiti
 
-Progetto di hackathon, concluso: è una demo completa, non un prodotto mantenuto.
+Progetto di hackathon, concluso ma **completo**: si apre dal browser, si gioca dall'inizio alla fine e non ha bisogno di un server. Non è un prodotto mantenuto.
 
 I limiti sono quelli dell'evento: nessun account e nessuna sincronizzazione tra dispositivi, contenuti in inglese, e una sola campagna narrativa. Con più tempo, il passo successivo sarebbe spostare lo stato su un backend per non perderlo cambiando browser.
