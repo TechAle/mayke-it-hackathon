@@ -1,17 +1,19 @@
 ---
 name: Totality
-tagline: Salute mentale, sotto forma di quest
-description: Un'app che trasforma le piccole abitudini quotidiane in quest, dove completi un incarico nella vita reale, guadagni esperienza, sali di livello e sblocchi dialoghi. Nata in un mese di hackathon con quattro persone che non si conoscevano, senza backend.
-highlight: Hackathon di un mese · coordinamento
+tagline: Abitudini quotidiane trasformate in quest
+description: App web statica nata in un hackathon di un mese con quattro persone che non si conoscevano prima. 47 quest a catena, 10 skill, 9 schede e 4 dialoghi, senza backend, con il gruppo coordinato da me.
+highlight: Hackathon · 47 quest · coordinamento
 stack:
-  - JavaScript
-languages: [JavaScript, CSS]
+  linguaggi: [JavaScript]
+  devops: [GitHub Actions]
 types: [frontend, game]
-priority: 3
+priority: 2
 status: finished
 start_date: 2024-05
 end_date: 2024-06
 ---
+
+Quattro sconosciuti, un mese di tempo e nessun tutor, e la demo è arrivata in fondo.
 
 ## Contesto
 
